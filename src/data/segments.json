@@ -1,0 +1,150 @@
+{
+    "_comment": "Coordinate system: origin=top-left. x increases rightward, y increases downward. All values in pixels.",
+    "imageSize": { "width": 2003, "height": 1264 },
+    "segments": [
+        {
+            "segment_number": 1,
+            "label": "Playing Room",
+            "zone_group": "Entertainment",
+            "bbox": { "x_left": 188, "y_top": 162, "x_right": 667, "y_bottom": 488, "width": 479, "height": 326 },
+            "centroid": { "x": 428, "y": 327 },
+            "area_px": 131745
+        },
+        {
+            "segment_number": 2,
+            "label": "Multipurpose Room",
+            "zone_group": "Entertainment",
+            "bbox": { "x_left": 667, "y_top": 158, "x_right": 955, "y_bottom": 484, "width": 288, "height": 326 },
+            "centroid": { "x": 810, "y": 329 },
+            "area_px": 81093
+        },
+        {
+            "segment_number": 3,
+            "label": "Prayer Room",
+            "zone_group": "Spiritual",
+            "bbox": { "x_left": 955, "y_top": 164, "x_right": 1207, "y_bottom": 493, "width": 252, "height": 329 },
+            "centroid": { "x": 1073, "y": 311 },
+            "area_px": 59037
+        },
+        {
+            "segment_number": 4,
+            "label": "Maid's Suite",
+            "zone_group": "Service",
+            "bbox": { "x_left": 1207, "y_top": 160, "x_right": 1427, "y_bottom": 520, "width": 220, "height": 360 },
+            "centroid": { "x": 1331, "y": 356 },
+            "area_px": 70992
+        },
+        {
+            "segment_number": 5,
+            "label": "Hard Kitchen",
+            "zone_group": "Service",
+            "bbox": { "x_left": 1425, "y_top": 156, "x_right": 1586, "y_bottom": 418, "width": 161, "height": 262 },
+            "centroid": { "x": 1511, "y": 290 },
+            "area_px": 31081
+        },
+        {
+            "segment_number": 6,
+            "label": "Outdoor Seating",
+            "zone_group": "Entertainment",
+            "bbox": { "x_left": 182, "y_top": 488, "x_right": 700, "y_bottom": 802, "width": 518, "height": 314 },
+            "centroid": { "x": 438, "y": 634 },
+            "area_px": 139410
+        },
+        {
+            "segment_number": 7,
+            "label": "Entertainment Hall",
+            "zone_group": "Entertainment",
+            "bbox": { "x_left": 184, "y_top": 774, "x_right": 684, "y_bottom": 1103, "width": 500, "height": 329 },
+            "centroid": { "x": 440, "y": 934 },
+            "area_px": 144162
+        },
+        {
+            "segment_number": 8,
+            "label": "Lounge",
+            "zone_group": "Entertainment",
+            "bbox": { "x_left": 667, "y_top": 482, "x_right": 1073, "y_bottom": 785, "width": 406, "height": 303 },
+            "centroid": { "x": 876, "y": 635 },
+            "area_px": 108972
+        },
+        {
+            "segment_number": 9,
+            "label": "Store",
+            "zone_group": "Service",
+            "bbox": { "x_left": 1073, "y_top": 484, "x_right": 1198, "y_bottom": 878, "width": 125, "height": 394 },
+            "centroid": { "x": 1141, "y": 677 },
+            "area_px": 45740
+        },
+        {
+            "segment_number": 10,
+            "label": "Powder Room",
+            "zone_group": "Bathrooms",
+            "bbox": { "x_left": 1063, "y_top": 876, "x_right": 1213, "y_bottom": 986, "width": 150, "height": 110 },
+            "centroid": { "x": 1143, "y": 929 },
+            "area_px": 12373
+        },
+        {
+            "segment_number": 11,
+            "label": "Bath",
+            "zone_group": "Bathrooms",
+            "bbox": { "x_left": 1065, "y_top": 988, "x_right": 1135, "y_bottom": 1090, "width": 70, "height": 102 },
+            "centroid": { "x": 1109, "y": 1035 },
+            "area_px": 6427
+        },
+        {
+            "segment_number": 12,
+            "label": "WC",
+            "zone_group": "Bathrooms",
+            "bbox": { "x_left": 1139, "y_top": 984, "x_right": 1211, "y_bottom": 1094, "width": 72, "height": 110 },
+            "centroid": { "x": 1176, "y": 1034 },
+            "area_px": 5577
+        },
+        {
+            "segment_number": 13,
+            "label": "Driver's Suite",
+            "zone_group": "Service",
+            "bbox": { "x_left": 1207, "y_top": 732, "x_right": 1431, "y_bottom": 1096, "width": 224, "height": 364 },
+            "centroid": { "x": 1327, "y": 912 },
+            "area_px": 71627
+        },
+        {
+            "segment_number": 14,
+            "label": "Dress",
+            "zone_group": "Dressing",
+            "bbox": { "x_left": 1194, "y_top": 624, "x_right": 1308, "y_bottom": 719, "width": 114, "height": 95 },
+            "centroid": { "x": 1264, "y": 685 },
+            "area_px": 8417
+        },
+        {
+            "segment_number": 15,
+            "label": "Bath",
+            "zone_group": "Bathrooms",
+            "bbox": { "x_left": 1302, "y_top": 624, "x_right": 1438, "y_bottom": 734, "width": 136, "height": 110 },
+            "centroid": { "x": 1372, "y": 689 },
+            "area_px": 11259
+        },
+        {
+            "segment_number": 16,
+            "label": "Dress",
+            "zone_group": "Dressing",
+            "bbox": { "x_left": 1196, "y_top": 520, "x_right": 1306, "y_bottom": 624, "width": 110, "height": 104 },
+            "centroid": { "x": 1262, "y": 580 },
+            "area_px": 8458
+        },
+        {
+            "segment_number": 17,
+            "label": "Bath",
+            "zone_group": "Bathrooms",
+            "bbox": { "x_left": 1304, "y_top": 522, "x_right": 1429, "y_bottom": 622, "width": 125, "height": 100 },
+            "centroid": { "x": 1372, "y": 579 },
+            "area_px": 11273
+        },
+        {
+            "segment_number": 18,
+            "label": "MEP Room",
+            "zone_group": "Service",
+            "bbox": { "x_left": 1425, "y_top": 418, "x_right": 1586, "y_bottom": 1090, "width": 161, "height": 672 },
+            "centroid": { "x": 1512, "y": 752 },
+            "area_px": 95910
+        }
+    ]
+}
